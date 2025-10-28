@@ -1,0 +1,11 @@
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\bin\Release\net9.0\BlueSand.RiverHorse.Core.deps.json
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\bin\Release\net9.0\BlueSand.RiverHorse.Core.dll
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\bin\Release\net9.0\BlueSand.RiverHorse.Core.pdb
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\obj\Release\net9.0\BlueSand.RiverHorse.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\obj\Release\net9.0\BlueSand.RiverHorse.Core.AssemblyInfoInputs.cache
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\obj\Release\net9.0\BlueSand.RiverHorse.Core.AssemblyInfo.cs
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\obj\Release\net9.0\BlueSand.RiverHorse.Core.csproj.CoreCompileInputs.cache
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\obj\Release\net9.0\BlueSand.RiverHorse.Core.dll
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\obj\Release\net9.0\refint\BlueSand.RiverHorse.Core.dll
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\obj\Release\net9.0\BlueSand.RiverHorse.Core.pdb
+C:\TEST\BlueStage.Epinikion.Logos\src\BlueSand.RiverHorse.Core\obj\Release\net9.0\ref\BlueSand.RiverHorse.Core.dll

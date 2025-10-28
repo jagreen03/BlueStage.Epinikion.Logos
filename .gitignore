@@ -1,0 +1,105 @@
+# ----------------------------------------------------
+# 1. VISUAL STUDIO / IDE / PROJECT CACHES
+# ----------------------------------------------------
+
+# Visual Studio Solution User Options
+*.user
+*.suo
+*.sln.docstates
+
+# Visual Studio Project Cache folders (.vs folder)
+/.vs/
+
+# Visual Studio Temporary/Test files
+*.vshost.*
+*.testsettings
+*.trx
+*.userprefs
+*.csproj.user
+
+# Resharper / Rider caches
+*.ReSharper*
+*.DotSettings
+.idea/
+
+# ----------------------------------------------------
+# 2. BUILD ARTIFACTS / COMPILER OUTPUT
+# ----------------------------------------------------
+
+# Standard .NET build output folders
+/bin/
+/obj/
+
+# Ignore all DLLs and PDBs within the base project structure
+**/*.dll
+**/*.pdb
+
+# ----------------------------------------------------
+# 3. NODE/FRONTEND (Angular / npm)
+# ----------------------------------------------------
+
+# Ignore standard package manager artifacts
+/node_modules/
+
+# ----------------------------------------------------
+# 4. ENVIRONMENT / LOGGING / SECRETS
+# ----------------------------------------------------
+
+# User Secrets (HIGHLY SENSITIVE) - Prevents checking in real client secrets
+appsettings.json.user
+appsettings.*.user
+**/secrets.json
+**/UserSecretsId
+
+# Kestrel / Hosting certificate files
+*.pfx
+
+# Log files (as defined in your web.config and application)
+**/logs/
+**/*.tmp
+**/*.temp
+
+# ----------------------------------------------------
+# 5. CONTENT / KNOWLEDGE BASE (Obsidian, etc.)
+# ----------------------------------------------------
+
+# Ignore the Obsidian knowledge base folder and cache
+# This ensures personal notes/layouts are not committed to the source code repo.
+/.obsidian/
+
+# ----------------------------------------------------
+# 6. IIS / DEPLOYMENT TARGETS
+# ----------------------------------------------------
+
+# Ignore all published output folders (prevents committing IIS/Kestrel payloads)
+**/publish/
+
+# ----------------------------------------------------
+# 7. WINDOWS / OS
+# ----------------------------------------------------
+Thumbs.db
+Desktop.ini
+/BlueSand.Sovereign.Ledger/bin/Debug
+/BlueSand.Sovereign.Ledger/obj/Debug
+/BlueStage.Epinikion/bin/Debug/net9.0
+/BlueStage.Epinikion/obj/Debug/net9.0
+/BlueStage.Epinikion/obj/Release/net9.0
+/src/BlueSand.RiverHorse.Core/bin/Debug/net9.0
+/src/BlueSand.RiverHorse.Gateway/bin/Debug/net9.0
+/src/BlueSand.RiverHorse.Gateway/obj/Debug/net9.0
+/src/BlueStage.Core/bin
+/src/BlueStage.Core/obj
+/src/CodeAscension.Library/bin
+/src/CodeAscension.Library/obj
+/src/CoyoteKit/bin
+/src/CoyoteKit/obj
+/src/PowerShellValidator/bin
+/src/PowerShellValidator/obj
+/src/PythonValidator/bin
+/src/PythonValidator/obj
+/src/Validator.RestAPI/bin/Debug/net9.0
+/src/Validator.RestAPI/obj
+/src/BlueSand.RiverHorse.Gateway/obj
+/BlueStage.Epinikion/obj
+/src/BlueSand.RiverHorse.Core/bin/Release/net9.0
+/src/Validator.UI/obj/Debug
